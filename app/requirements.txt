@@ -1,0 +1,8 @@
+librosa
+soundfile
+pydub
+fastapi
+uvicorn
+numpy
+openai-whisper
+torch
